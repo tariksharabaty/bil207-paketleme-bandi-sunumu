@@ -1,4 +1,4 @@
-# 📦 Paketleme Bandında Parti Seçimi (Proje 18)
+# 📦 Paketleme Bandında Parti Seçimi (BİL-207)
 
 **İstanbul Kent Üniversitesi** — Bilgisayar Mühendisliği Bölümü (2. Sınıf)  
 **Ders:** BİL207 Sayısal Mantık Tasarımı  
